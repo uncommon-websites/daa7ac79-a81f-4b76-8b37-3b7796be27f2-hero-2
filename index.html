@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Hero Section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-display {
+            font-family: 'Oswald', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-black antialiased">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-[#9EE8F7] py-2.5 px-4 text-center text-[13px] font-medium text-slate-900">
+        ResolveAI scales to 100K resolutions daily for growing SaaS teams
+        <span class="mx-2 text-slate-400">|</span>
+        <a href="#" class="inline-flex items-center hover:underline">
+            Learn more 
+            <svg class="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="max-w-[1400px] mx-auto px-6 py-5 flex items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-black text-white flex items-center justify-center rounded-sm">
+                <!-- Abstract Logo Icon -->
+                <svg viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <path d="M4 4h8v8H4V4zm12 0h4v4h-4V4zm0 8h4v8h-8v-4h4v-4zm-8 4v4H4v-8h4v4z" />
+                </svg>
+            </div>
+            <span class="text-xl font-bold tracking-tight">ResolveAI</span>
+        </div>
+
+        <!-- Nav Links -->
+        <div class="hidden lg:flex items-center gap-8 text-[11px] font-bold tracking-wide text-slate-600 uppercase">
+            <div class="group relative cursor-pointer flex items-center gap-1 hover:text-black">
+                Products
+                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+            <a href="#" class="hover:text-black">Pricing</a>
+            <a href="#" class="hover:text-black">Tour</a>
+            <div class="group relative cursor-pointer flex items-center gap-1 hover:text-black">
+                Platform
+                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+            <div class="group relative cursor-pointer flex items-center gap-1 hover:text-black">
+                Resources
+                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </div>
+        </div>
+
+        <!-- Auth Buttons -->
+        <div class="flex items-center gap-3">
+            <button class="px-4 py-2 text-sm font-medium border border-gray-300 rounded hover:bg-gray-50 transition-colors">Log in</button>
+            <button class="px-4 py-2 text-sm font-medium bg-[#111] text-white rounded hover:bg-black transition-colors">Get started</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="pt-16 pb-0">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            
+            <!-- Headline -->
+            <h1 class="font-display text-[60px] md:text-[90px] leading-[0.85] font-bold uppercase tracking-tighter text-[#111] mb-8">
+                Instant Support.<br>
+                Automated BPO for<br>
+                Scaling Teams.
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-xl md:text-2xl font-bold text-[#111] tracking-tight mb-10">
+                Deliver instant resolutions with 24/7 AI-powered support and human-in-the-loop workflows.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20">
+                <button class="h-12 px-6 bg-[#111] text-white rounded-md font-medium flex items-center gap-2 hover:bg-black transition-colors group">
+                    Get started
+                    <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+                <button class="h-12 px-6 bg-white text-[#111] border border-gray-300 rounded-md font-medium flex items-center gap-2 hover:bg-gray-50 transition-colors">
+                    See ResolveAI
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Hero Image Container -->
+        <div class="w-full relative h-[400px] md:h-[600px] overflow-hidden">
+            <!-- Main Background Image -->
+            <img src="https://imolwncbqxugevwmleed.supabase.co/storage/v1/object/public/public-assets/hero-images/daa7ac79-a81f-4b76-8b37-3b7796be27f2/hero-2-img-0-1770074568784.png" alt="Woman working" class="w-full h-full object-cover object-top">
+            
+            <!-- Floating UI Card Overlay -->
+            <div class="absolute bottom-16 right-4 md:right-24 lg:right-48 bg-black/60 backdrop-blur-md border border-white/10 rounded-xl p-4 flex items-center gap-4 max-w-sm shadow-2xl animate-fade-in-up">
+                <!-- Check Icon Box -->
+                <div class="w-10 h-10 bg-[#5F6F50] rounded flex items-center justify-center border border-white/20 shrink-0">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                
+                <!-- Text Content -->
+                <div class="text-left">
+                    <div class="text-gray-300 text-xs font-medium mb-0.5">Resolution achieved</div>
+                    <div class="text-white text-sm font-bold leading-tight">Ticket #1024: Refund processed via automated workflow</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
